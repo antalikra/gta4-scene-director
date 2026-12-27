@@ -63,7 +63,7 @@ You should not trust a file from a stranger just because he says so. Here is wha
 
 - **The zip is built by GitHub, not on my PC.** The [workflow](.github/workflows/build.yml) compiles the source you see here, and GitHub signs a statement about it. To check that your file really came from this source: `gh attestation verify SceneDirector.zip --repo antalikra/gta4-scene-director` (with the [GitHub CLI](https://cli.github.com)).
 - **VirusTotal**: the link to the report is in the notes of every release. Its page shows the SHA-256 of the file. Compare it with yours: `Get-FileHash SceneDirector.zip` in PowerShell. Better still, upload your copy yourself.
-- **Or build it yourself**, see below. The source is about 700 lines.
+- **Or build it yourself**, see below. The source is under 900 short lines.
 
 What the plugin does on your PC:
 

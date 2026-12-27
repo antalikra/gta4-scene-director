@@ -34,13 +34,15 @@ static bool Open(float x, float y, float z, float h) {
     }
     return true;
 }
+static bool g_found;                              // scenes filmed in one go share the place found for the first of them
 static bool FindStage() {                         // the scene's own place, or the nearest open level road around the player
-    if (g_scene.hasStage) { ox = g_scene.stage[0]; oy = g_scene.stage[1]; oz = g_scene.stage[2]; oh = g_scene.stage[3]; return true; }
+    if (g_scene.hasStage) { g_found = false; ox = g_scene.stage[0]; oy = g_scene.stage[1]; oz = g_scene.stage[2]; oh = g_scene.stage[3]; return true; }
+    if (g_found) return true;
     float px = 0, py = 0, pz = 0; NAT(GET_CHAR_COORDINATES, g_me, &px, &py, &pz);
     for (float d = 30; d <= 180; d += 15) for (int k = 0; k < 16; ++k) {
         float x = 0, y = 0, z = 0, h = 0; const float a = k * 0.3927f;
         if (!YES(NAT(GET_CLOSEST_CAR_NODE_WITH_HEADING, px + d * cosf(a), py + d * sinf(a), pz, &x, &y, &z, &h)) || !Open(x, y, z, h)) continue;
-        ox = x; oy = y; oz = z; oh = h;
+        ox = x; oy = y; oz = z; oh = h; g_found = true;
         Log("to film at the same place again, put this line into the scene:  stage %.1f %.1f %.1f %.0f", x, y, z, h);
         return true;
     }

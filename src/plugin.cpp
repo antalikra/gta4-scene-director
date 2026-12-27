@@ -81,7 +81,7 @@ static void Begin() {
     if (YES(NAT0(IS_NETWORK_SESSION))) { Say("SceneDirector works in single player only"); return; }
     NAT(GET_PLAYER_CHAR, g_player, &g_me);
     if (YES(NAT(IS_CHAR_IN_ANY_CAR, g_me))) { Say("Leave the car first, then press F9"); return; }
-    g_list.clear(); g_at = 0; g_made = 0;
+    g_list.clear(); g_at = 0; g_made = 0; g_found = false;
     std::stringstream names(Ini("scenes", "orbit")); std::string n;
     while (std::getline(names, n, ',')) { n.erase(0, n.find_first_not_of(' ')); n.erase(n.find_last_not_of(' ') + 1); if (!n.empty()) g_list.push_back(n); }
     if (g_list.empty()) { Say("SceneDirector.ini names no scene"); return; }
