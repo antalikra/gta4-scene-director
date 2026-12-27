@@ -1,0 +1,10 @@
+# The simplest scene: a parked car, a person beside it, the camera goes round them.
+scene length=8 weather=sunny time=15:00
+
+car red at=0,0 model=admiral colour=27 driver=no
+ped bob at=0.5,2.2 heading=90
+
+camera 0   eye=8,3,1.6     look=0,0.8,0.8  fov=50
+camera 2.6 eye=2,9,2.2     look=0,0.8,0.8  fov=50
+camera 5.3 eye=-7,5,2.8    look=0,0.8,0.8  fov=50
+camera 8   eye=-8,-3,3.2   look=0,0.8,0.8  fov=50

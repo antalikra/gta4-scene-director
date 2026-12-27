@@ -1,0 +1,9 @@
+# A person is pushed and falls by the game's own physics. The camera watches the falling body.
+scene length=4.5 weather=sunny time=15:00
+
+ped bob at=0,0 heading=0
+
+1.0 push bob force=2,0 height=0.3     # forward 2, sideways 0, at chest height
+
+camera 0   eye=1.2,4.5,1.4  look=@bob  fov=45
+camera 4.5 eye=2.0,4.0,1.1  look=@bob  fov=45

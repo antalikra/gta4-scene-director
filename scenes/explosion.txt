@@ -1,0 +1,16 @@
+# A parked car blows up, a passer-by runs away.
+scene length=6 weather=cloudy time=20:00
+
+car red  at=0,0    model=admiral colour=27 driver=no
+car grey at=7,3.2  model=willard colour=5  driver=no
+ped ann  at=-9,2   heading=0
+ped bob  at=-6,1.5 heading=180
+
+0.2 walk ann to=6,2
+1.5 explode red
+1.5 slow 0.25
+4   slow 1
+4   run ann to=-25,3
+
+camera 0 eye=-14,6,1.8  look=0,0,1.0  fov=50
+camera 6 eye=-17,7,2.4  look=0,0,1.6  fov=50

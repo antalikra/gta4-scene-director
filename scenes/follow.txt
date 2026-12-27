@@ -1,0 +1,11 @@
+# The camera drives along with a car and swings from its back to its side.
+scene length=5 weather=cloudy time=18:30
+
+car red at=-28,0 model=admiral colour=27
+
+0 lights red
+0 drive red 11
+
+camera 0   eye=@red:-7,2.5,1.6  look=@red:2,0,0.7  fov=55
+camera 2.5 eye=@red:-3,5.0,1.0  look=@red:1,0,0.7  fov=50
+camera 5   eye=@red:4,4.5,0.9   look=@red:0,0,0.7  fov=50

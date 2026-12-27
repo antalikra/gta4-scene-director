@@ -1,0 +1,15 @@
+# A head-on crash at 30 m/s (108 km/h) each. The drivers fly out through the windscreens, eight times slower.
+scene length=9 weather=sunny time=17:00
+
+car red  at=-36,0            model=sultan  colour=27 ejects=yes
+car blue at=36,0.8 heading=180 model=admiral colour=65 ejects=yes
+
+0    drive red 30             # pushed until the cars are 10 m apart, then physics is alone
+0    drive blue 30
+0.95 slow 0.125
+7.5  slow 1
+
+camera 0   eye=-9,7.5,1.7   look=@red         fov=55
+camera 1.2 eye=-4,7,1.6     look=0,0.4,0.9    fov=50
+camera 5   eye=3,6.5,1.4    look=@red.driver  fov=45
+camera 9   eye=7,6,1.8      look=@red.driver  fov=45
