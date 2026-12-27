@@ -5,6 +5,8 @@ was, frame by frame.
 
 ![Two drivers in the air after a crash, their skeletons drawn from the saved positions](docs/crash.jpg)
 
+*Two drivers in the air after a crash, filmed eight times slower. The yellow skeletons are drawn from the positions the plugin saved.*
+
 You write a scene as a short text file:
 
 ```
