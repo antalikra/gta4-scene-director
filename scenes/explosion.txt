@@ -1,5 +1,5 @@
-# A parked car blows up, a passer-by runs away.
-scene length=6 weather=cloudy time=20:00
+# A parked car blows up beside two people, four times slower.
+scene length=6 weather=cloudy time=18:00
 
 car red  at=0,0    model=admiral colour=27 driver=no
 car grey at=7,3.2  model=willard colour=5  driver=no

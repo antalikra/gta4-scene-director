@@ -3,20 +3,23 @@
 A plugin that sets up any scene you like inside GTA IV, films it perfectly smoothly, and saves where every car and every bone
 was, frame by frame.
 
+![Two drivers in the air after a crash, their skeletons drawn from the saved positions](docs/crash.jpg)
+
 You write a scene as a short text file:
 
 ```
-scene length=9 weather=sunny time=17:00
+scene length=6.6 weather=sunny time=17:00
 
-car red  at=-36,0              model=sultan  ejects=yes
-car blue at=36,0.8 heading=180 model=admiral ejects=yes
+car red  at=-20,0              model=sultan  ejects=yes
+car blue at=20,0.8 heading=180 model=admiral ejects=yes
 
 0    drive red 30
 0    drive blue 30
-0.95 slow 0.125
+0.42 slow 0.125
 
-camera 0  eye=-9,7.5,1.7  look=@red         fov=55
-camera 9  eye=7,6,1.8     look=@red.driver  fov=45
+camera 0   eye=1,9,1.6   look=0,0.4,1.0    fov=60
+camera 3.2 eye=5,8.5,2   look=@red.driver  fov=50
+camera 6.6 eye=14,8,2.6  look=@red.driver  fov=45
 ```
 
 Press F9 in the game. You get:
